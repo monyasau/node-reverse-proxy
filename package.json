@@ -1,7 +1,7 @@
 {
   "name": "passthrough-proxy",
   "version": "1.0.0",
-  "author": "monyasau"
+  "author": "monyasau",
   "description": "reverse proxy passthrough",
   "type": "module",
   "main": "proxy.js",
